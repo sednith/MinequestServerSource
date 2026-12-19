@@ -245,7 +245,7 @@ misc:
   # `default` defers to the plugin's own author-declared preference.
   deprecated-verbose: default
   # Whether the end dimension is enabled and will be loaded.
-  enable-end: true
+  enable-end: false
   # Whether the nether dimension is enabled and will be loaded.
   enable-nether: true
   # Loads the permissions file before plugins, allowing them to check information set there immediately on enable.
