@@ -92,7 +92,7 @@ playworld = "127.0.0.1:25522"
 
 # In what order we should try servers when a player logs in or is kicked from a server.
 try = [
-    "adjustment"
+    "playworld"
 ]
 
 [forced-hosts]
