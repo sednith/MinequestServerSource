@@ -49,4 +49,4 @@ groups:
       - 'list'
   administrator:
     commands:
-      - '%group'
+      - '%ignore'
