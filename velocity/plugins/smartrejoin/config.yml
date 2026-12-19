@@ -34,7 +34,7 @@ fallback:
   # The server name or part of the name to look for.
   # For example, if type is 'RANDOM' and name is 'lobby', it will find any online server
   # like 'lobby-1', 'lobby-2', etc., and pick one at random.
-  name: "adjustment"
+  name: "playworld"
 
 # --- Default Rule ---
 # This rule is applied if a player's last server doesn't match any of the specific rules below.
