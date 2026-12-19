@@ -47,3 +47,6 @@ groups:
   player:
     commands:
       - 'list'
+  administrator:
+    commands:
+      - '%group'
